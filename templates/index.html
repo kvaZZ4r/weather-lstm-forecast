@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Тест FastAPI</title>
+</head>
+<body>
+    <h1>Тестовый сервер работает!</h1>
+    <form action="/predict" method="post">
+        <input type="text" name="values" placeholder="Введите 24 числа через запятую" size="50">
+        <button type="submit">Отправить</button>
+    </form>
+    {% if result %}
+    <h2>Результат: {{ result }}</h2>
+    {% endif %}
+    {% if error %}
+    <h2 style="color:red">Ошибка: {{ error }}</h2>
+    {% endif %}
+</body>
+</html>

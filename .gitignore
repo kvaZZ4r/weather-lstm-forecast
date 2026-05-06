@@ -1,0 +1,7 @@
+*.pyc
+__pycache__/
+*.h5
+*.save
+weather_rostov.csv
+*.png
+.DS_Store

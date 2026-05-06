@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+fastapi
+uvicorn
+joblib
+jinja2
+python-multipart
+openmeteo-requests
+requests
